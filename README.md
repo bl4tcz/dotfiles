@@ -46,7 +46,7 @@ On top of Omarchy's defaults (`omarchy menu keybindings --print`):
 ## Install on a fresh Omarchy machine
 
 ```bash
-git clone https://github.com/eynort/dotfiles.git ~/Downloads/dotfiles
+git clone https://github.com/bl4tcz/dotfiles.git ~/Downloads/dotfiles
 ~/Downloads/dotfiles/omarchy-install.sh            # laptop / any machine
 ~/Downloads/dotfiles/omarchy-install.sh --desktop  # + desktop monitor config
 ```
